@@ -1,19 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.2",
-  "versionCode": 3,
-  "archive": "client-patch-1.0.2.zip",
-  "archiveSha256": "d0637c3dba36ad30bba936f7dd71674058ce63361e6b4917418e70d175f7afee",
+  "version": "1.0.3",
+  "versionCode": 4,
+  "archive": "client-patch-1.0.3.zip",
+  "archiveSha256": "4a35381989ecc88b8f6d0a2a3d382b0416ee3a75a1b539b6c9739cfcf73b00c5",
   "files": [
     {
       "path": "Game/amped.kar",
-      "size": 416274351,
-      "sha256": "74a1881644039b1dc8b7685089140bac0613d1739350c292eaa01e88ff64be99"
-    },
-    {
-      "path": "Launcher/online/client-bootstrap.jar",
-      "size": 23477,
-      "sha256": "05e279052d702848932f54a9535a98d92862e0b0acc111c274c82acf5bdc2632"
+      "size": 416304595,
+      "sha256": "1b4d2a7fff075d8b9eb5facc3a2c4ba9ff1a41490f526dc3c84e4aa2dbb16a1e"
     },
     {
       "path": "Launcher/reader/kar-reader.jar",
@@ -23,7 +18,7 @@
     {
       "path": "Launcher/client64/lib/keel_window_resize64.dll",
       "size": 103424,
-      "sha256": "72da32efda13e8cd0e7255375773580102307b6cee2e5bf1c0cf699b4afdf79c"
+      "sha256": "6c209b8a8412f6408ac9d9a8934dedd991646fddeaa1c594ac8527544f749986"
     },
     {
       "path": "Launcher/accessory-skills.tsv",
