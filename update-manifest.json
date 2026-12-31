@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "versionCode": 1,
+  "archive": "client-patch-1.0.0.zip",
+  "archiveSha256": "a35d940df35f2647b6b23e657adad335b2311afede89125d6eba6a1350d61caf",
+  "files": [
+    {
+      "path": "Game/amped.kar",
+      "size": 364442278,
+      "sha256": "874020f45ad41e884be500343ee9e8f00a468cdeb52a493819f0ae9a6f53a0a1"
+    },
+    {
+      "path": "Launcher/online/client-bootstrap.jar",
+      "size": 23477,
+      "sha256": "3f8f134616e103b675a231f847aa7776b35a727b290e6477ebbfc15f4bac2c9c"
+    },
+    {
+      "path": "Launcher/reader/kar-reader.jar",
+      "size": 1450473,
+      "sha256": "1081f130da79e6a0106499d4aa9a087fae9862c8b497fc65d7221bee7ecf1d00"
+    },
+    {
+      "path": "Launcher/client64/lib/keel_window_resize64.dll",
+      "size": 103424,
+      "sha256": "72da32efda13e8cd0e7255375773580102307b6cee2e5bf1c0cf699b4afdf79c"
+    },
+    {
+      "path": "Launcher/accessory-skills.tsv",
+      "size": 5333428,
+      "sha256": "e93579ea947008d136b93c3e32e93f08dde3c44ca94f2ed76ca50c68a4acdff7"
+    },
+    {
+      "path": "Launcher/accessory-sources.tsv",
+      "size": 1702683,
+      "sha256": "5f49b17280826682a14986191bb961d5518aa930ec45937d88c4e638f8449b35"
+    },
+    {
+      "path": "Launcher/capsules.tsv",
+      "size": 190202,
+      "sha256": "d3b2db2913162159d2f2fafadb211c3bb6296785e00f684c9e35e3c5c3bf19fd"
+    },
+    {
+      "path": "Launcher/challenge-goods.tsv",
+      "size": 7142,
+      "sha256": "fa59229822e969d68f263a2feab3aceb517068be99916c75cf535c5edcd9a54b"
+    },
+    {
+      "path": "Launcher/challenge-prizes.tsv",
+      "size": 39775,
+      "sha256": "96b7d0224c76fe799f01cd5e4b6611aad22424d3a596303f80bf95de88734e48"
+    },
+    {
+      "path": "Launcher/challenges.tsv",
+      "size": 4893,
+      "sha256": "21a50b4d33fa80aee28a58bcf87653bfe2991a8a50ccd87088927cf66d1bc4a9"
+    },
+    {
+      "path": "Launcher/combine-supply.tsv",
+      "size": 1081,
+      "sha256": "93931c70d4079ece417bc0081be63d0dacd15e1ff286c62fe7d43c9bc2093132"
+    },
+    {
+      "path": "Launcher/combine.tsv",
+      "size": 223699,
+      "sha256": "d6684a7e23c1a976093282b6319eb40cadff76670cf2e2df0cc176ac56cbb500"
+    },
+    {
+      "path": "Launcher/gm-gear.tsv",
+      "size": 177147,
+      "sha256": "d99c9a36566bd060a7c1a63770072a26290bfc01ff3d65b0a387fe944cd1721d"
+    },
+    {
+      "path": "Launcher/quest-island.tsv",
+      "size": 1322,
+      "sha256": "9f3057b771a5ae2bace4504091d64536f6d7bd35be569d056ca6664e2d0bbd71"
+    },
+    {
+      "path": "Launcher/quests.tsv",
+      "size": 55524,
+      "sha256": "714f08b0bfc4f8656ae59b6be07f592024e2cb3c6fa982fd4af05ebf9d4c89a6"
+    },
+    {
+      "path": "Launcher/shop-catalog.tsv",
+      "size": 174157,
+      "sha256": "55600ce49d5c45e9b25e83732f89ef3f7f71c40a31bc7537455a611e716a4278"
+    },
+    {
+      "path": "Launcher/shop-excluded.tsv",
+      "size": 78893,
+      "sha256": "0e36dd87ceface0a1b54bd21aa86337fd5413a7b44f0c519f353f278a48c9222"
+    },
+    {
+      "path": "Launcher/treasure.tsv",
+      "size": 4226488,
+      "sha256": "03cbd29af11f9e9d21e6bd13ff649858f73de30bd77549d364649253dad0cf41"
+    }
+  ]
+}
