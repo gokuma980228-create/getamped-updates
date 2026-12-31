@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.3",
-  "versionCode": 4,
-  "archive": "client-patch-1.0.3.zip",
-  "archiveSha256": "4a35381989ecc88b8f6d0a2a3d382b0416ee3a75a1b539b6c9739cfcf73b00c5",
+  "version": "1.0.4",
+  "versionCode": 10,
+  "archive": "client-patch-1.0.4.zip",
+  "archiveSha256": "193eef451747e3ac90b0ec2a4ccca5a11ba445348bdc1369e2a0aaa391fd69b2",
   "files": [
     {
       "path": "Game/amped.kar",
-      "size": 416304595,
-      "sha256": "1b4d2a7fff075d8b9eb5facc3a2c4ba9ff1a41490f526dc3c84e4aa2dbb16a1e"
+      "size": 416635646,
+      "sha256": "853eccf3823d3b8a01287141dd90c0ec95818e4ad1d9349b6fbad2e7b8b3eed1"
     },
     {
       "path": "Launcher/reader/kar-reader.jar",
@@ -17,8 +17,8 @@
     },
     {
       "path": "Launcher/client64/lib/keel_window_resize64.dll",
-      "size": 103424,
-      "sha256": "6c209b8a8412f6408ac9d9a8934dedd991646fddeaa1c594ac8527544f749986"
+      "size": 118272,
+      "sha256": "295610c6286f1c249ce0d33e6f76626b3a989b644652f09486fc880d2de681fd"
     },
     {
       "path": "Launcher/accessory-skills.tsv",
@@ -82,8 +82,8 @@
     },
     {
       "path": "Launcher/shop-excluded.tsv",
-      "size": 78893,
-      "sha256": "0e36dd87ceface0a1b54bd21aa86337fd5413a7b44f0c519f353f278a48c9222"
+      "size": 71869,
+      "sha256": "61dcc132ed531b909204b2987c209e65a0e2da9ccbaaa68436a9b52e05a5f445"
     },
     {
       "path": "Launcher/treasure.tsv",
