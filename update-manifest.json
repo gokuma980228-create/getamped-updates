@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "version": "1.0.1",
-  "versionCode": 2,
-  "archive": "client-patch-1.0.1.zip",
-  "archiveSha256": "1513d5daef7a924a10d361c0830e792bee97a792e91e060d32a66b5c8ba820d1",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "archive": "client-patch-1.0.2.zip",
+  "archiveSha256": "d0637c3dba36ad30bba936f7dd71674058ce63361e6b4917418e70d175f7afee",
   "files": [
     {
       "path": "Game/amped.kar",
-      "size": 416127391,
-      "sha256": "3ace72179401451f3dd7158c0e3cf0f8de182d68d893a11b26e04af94537e1ac"
+      "size": 416274351,
+      "sha256": "74a1881644039b1dc8b7685089140bac0613d1739350c292eaa01e88ff64be99"
     },
     {
       "path": "Launcher/online/client-bootstrap.jar",
       "size": 23477,
-      "sha256": "7959a348e0bd2dfd9a3ba941c015d9e8b6508d2577720aaa1bbac6b9eb44c878"
+      "sha256": "05e279052d702848932f54a9535a98d92862e0b0acc111c274c82acf5bdc2632"
     },
     {
       "path": "Launcher/reader/kar-reader.jar",
